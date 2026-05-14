@@ -1,0 +1,41 @@
+/* Existing body styles... */
+
+/* Bubble Banner */
+.bubble-banner {
+  background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+  color: white;
+  padding: 4rem 2rem;
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(59, 130, 246, 0.3);
+  animation: bubbleAnim 8s ease-in-out infinite alternate;
+  margin-bottom: 3rem;
+}
+
+@keyframes bubbleAnim {
+  0% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+  100% { border-radius: 60% 40% 30% 70% / 50% 60% 40% 50%; }
+}
+
+/* Horizontal Scroll Carousel */
+.product-carousel {
+  display: flex;
+  overflow-x: auto;
+  gap: 1.5rem;
+  padding-bottom: 1rem;
+  scroll-snap-type: x mandatory;
+}
+
+.product-carousel::-webkit-scrollbar {
+  height: 8px;
+}
+
+.product-carousel::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.carousel-item-wrapper {
+  flex: 0 0 280px; /* Fixed width for carousel cards */
+  scroll-snap-align: start;
+}
